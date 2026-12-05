@@ -1,0 +1,110 @@
+{"id": "bieu:89#1", "text": "Tàu thủy, thuyền và các kết cấu nổi"}
+{"id": "bieu:8901#1", "text": "Tàu thủy chở khách, thuyền, xuồng du lịch, phà, tàu thủy chở hàng, xà lan và các tàu thuyền tương tự để vận chuyển người hoặc hàng hóa"}
+{"id": "bieu:890110#1", "text": "- Tàu thủy chở khách, thuyền, xuồng du lịch và các tàu thuyền tương tự được thiết kế chủ yếu để vận chuyển người; phà các loại:"}
+{"id": "bieu:89011010#1", "text": "- - Tổng dung tích (gross tonnage) không quá 26"}
+{"id": "bieu:89011020#1", "text": "- - Tổng dung tích (gross tonnage) trên 26 nhưng không quá 500"}
+{"id": "bieu:89011060#1", "text": "- - Tổng dung tích (gross tonnage) trên 500 nhưng không quá 1.000"}
+{"id": "bieu:89011070#1", "text": "- - Tổng dung tích (gross tonnage) trên 1.000 nhưng không quá 4.000"}
+{"id": "bieu:89011080#1", "text": "- - Tổng dung tích (gross tonnage) trên 4.000 nhưng không quá 5.000"}
+{"id": "bieu:89011090#1", "text": "- - Tổng dung tích (gross tonnage) trên 5.000"}
+{"id": "bieu:890120#1", "text": "- Tàu chở chất lỏng hoặc khí hóa lỏng:"}
+{"id": "bieu:89012050#1", "text": "- - Tổng dung tích (gross tonnage) không quá 5.000"}
+{"id": "bieu:8901207#1", "text": "- - Tổng dung tích (gross tonnage) trên 5.000 nhưng không quá 50.000:"}
+{"id": "bieu:89012071#1", "text": "- - - Tổng dung tích (gross tonnage) trên 5.000 nhưng không quá 20.000"}
+{"id": "bieu:89012072#1", "text": "- - - Tổng dung tích (gross tonnage) trên 20.000 nhưng không quá 30.000"}
+{"id": "bieu:89012073#1", "text": "- - - Tổng dung tích (gross tonnage) trên 30.000 nhưng không quá 50.000"}
+{"id": "bieu:89012080#1", "text": "- - Tổng dung tích (gross tonnage) trên 50.000"}
+{"id": "bieu:890130#1", "text": "- Tàu thuyền đông lạnh, trừ loại thuộc phân nhóm 8901.20:"}
+{"id": "bieu:89013050#1", "text": "- - Tổng dung tích (gross tonnage) không quá 5.000"}
+{"id": "bieu:89013070#1", "text": "- - Tổng dung tích (gross tonnage) trên 5.000 nhưng không quá 50.000"}
+{"id": "bieu:89013080#1", "text": "- - Tổng dung tích (gross tonnage) trên 50.000"}
+{"id": "bieu:890190#1", "text": "- Tàu thuyền khác để vận chuyển hàng hóa và tàu thuyền khác để vận chuyển cả người và hàng hóa:"}
+{"id": "bieu:8901901#1", "text": "- - Không có động cơ đẩy:"}
+{"id": "bieu:89019011#1", "text": "- - - Tổng dung tích (gross tonnage) không quá 26"}
+{"id": "bieu:89019012#1", "text": "- - - Tổng dung tích (gross tonnage) trên 26 nhưng không quá 500"}
+{"id": "bieu:89019014#1", "text": "- - - Tổng dung tích (gross tonnage) trên 500"}
+{"id": "bieu:8901903#1", "text": "- - Có động cơ đẩy:"}
+{"id": "bieu:89019031#1", "text": "- - - Tổng dung tích (gross tonnage) không quá 26"}
+{"id": "bieu:89019032#1", "text": "- - - Tổng dung tích (gross tonnage) trên 26 nhưng không quá 500"}
+{"id": "bieu:89019033#1", "text": "- - - Tổng dung tích (gross tonnage) trên 500 nhưng không quá 1.000"}
+{"id": "bieu:89019034#1", "text": "- - - Tổng dung tích (gross tonnage) trên 1.000 nhưng không quá 4.000"}
+{"id": "bieu:89019035#1", "text": "- - - Tổng dung tích (gross tonnage) trên 4.000 nhưng không quá 5.000"}
+{"id": "bieu:89019036#1", "text": "- - - Tổng dung tích (gross tonnage) trên 5.000 nhưng không quá 50.000"}
+{"id": "bieu:89019037#1", "text": "- - - Tổng dung tích (gross tonnage) trên 50.000"}
+{"id": "bieu:8902#1", "text": "Tàu thuyền đánh bắt thủy sản; tàu chế biến và các loại tàu khác dùng cho chế biến hoặc bảo quản thủy sản đánh bắt"}
+{"id": "bieu:890200#1", "text": "Tàu thuyền đánh bắt thủy sản; tàu chế biến và các loại tàu khác dùng cho chế biến hoặc bảo quản thủy sản đánh bắt"}
+{"id": "bieu:8902003#1", "text": "- Tàu thuyền đánh bắt thủy sản:"}
+{"id": "bieu:89020031#1", "text": "- - Tổng dung tích (gross tonnage) không quá 26"}
+{"id": "bieu:89020032#1", "text": "- - Tổng dung tích (gross tonnage) trên 26 nhưng dưới 40"}
+{"id": "bieu:89020033#1", "text": "- - Tổng dung tích (gross tonnage) từ 40 trở lên nhưng không quá 101"}
+{"id": "bieu:89020034#1", "text": "- - Tổng dung tích (gross tonnage) trên 101 nhưng không quá 250"}
+{"id": "bieu:89020035#1", "text": "- - Tổng dung tích (gross tonnage) trên 250 nhưng không quá 1.000"}
+{"id": "bieu:89020036#1", "text": "- - Tổng dung tích (gross tonnage) trên 1.000 nhưng không quá 4.000"}
+{"id": "bieu:89020037#1", "text": "- - Tổng dung tích (gross tonnage) trên 4.000"}
+{"id": "bieu:8902004#1", "text": "- Loại khác:"}
+{"id": "bieu:89020041#1", "text": "- - Tổng dung tích (gross tonnage) không quá 26"}
+{"id": "bieu:89020042#1", "text": "- - Tổng dung tích (gross tonnage) trên 26 nhưng dưới 40"}
+{"id": "bieu:89020043#1", "text": "- - Tổng dung tích (gross tonnage) từ 40 trở lên nhưng không quá 101"}
+{"id": "bieu:89020044#1", "text": "- - Tổng dung tích (gross tonnage) trên 101 nhưng không quá 250"}
+{"id": "bieu:89020045#1", "text": "- - Tổng dung tích (gross tonnage) trên 250 nhưng không quá 1.000"}
+{"id": "bieu:89020046#1", "text": "- - Tổng dung tích (gross tonnage) trên 1.000 nhưng không quá 4.000"}
+{"id": "bieu:89020047#1", "text": "- - Tổng dung tích (gross tonnage) trên 4.000"}
+{"id": "bieu:8903#1", "text": "Du thuyền hạng nhẹ và các loại tàu thuyền khác phục vụ nghỉ ngơi, giải trí hoặc thể thao; thuyền dùng mái chèo và canô"}
+{"id": "bieu:89031#1", "text": "- Thuyền, xuồng có thể bơm hơi (bao gồm cả thuyền, xuồng thân cứng có thể bơm hơi):"}
+{"id": "bieu:890311#1", "text": "- - Được trang bị hoặc thiết kế để lắp với động cơ, trọng lượng không tải (tịnh) (không bao gồm động cơ) không quá 100 kg"}
+{"id": "bieu:89031100#1", "text": "- - Được trang bị hoặc thiết kế để lắp với động cơ, trọng lượng không tải (tịnh) (không bao gồm động cơ) không quá 100 kg"}
+{"id": "bieu:890312#1", "text": "- - Không được thiết kế để sử dụng với động cơ và trọng lượng không tải (tịnh) không quá 100 kg"}
+{"id": "bieu:89031200#1", "text": "- - Không được thiết kế để sử dụng với động cơ và trọng lượng không tải (tịnh) không quá 100 kg"}
+{"id": "bieu:890319#1", "text": "- - Loại khác"}
+{"id": "bieu:89031900#1", "text": "- - Loại khác"}
+{"id": "bieu:89032#1", "text": "- Thuyền buồm, trừ loại có thể bơm hơi, có hoặc không có động cơ phụ trợ:"}
+{"id": "bieu:890321#1", "text": "- - Có chiều dài không quá 7,5 m"}
+{"id": "bieu:89032100#1", "text": "- - Có chiều dài không quá 7,5 m"}
+{"id": "bieu:890322#1", "text": "- - Có chiều dài trên 7,5 m nhưng không quá 24 m"}
+{"id": "bieu:89032200#1", "text": "- - Có chiều dài trên 7,5 m nhưng không quá 24 m"}
+{"id": "bieu:890323#1", "text": "- - Có chiều dài trên 24 m"}
+{"id": "bieu:89032300#1", "text": "- - Có chiều dài trên 24 m"}
+{"id": "bieu:89033#1", "text": "- Thuyền máy, trừ loại có thể bơm hơi, không bao gồm thuyền máy có gắn máy bên ngoài:"}
+{"id": "bieu:890331#1", "text": "- - Có chiều dài không quá 7,5 m"}
+{"id": "bieu:89033100#1", "text": "- - Có chiều dài không quá 7,5 m"}
+{"id": "bieu:890332#1", "text": "- - Có chiều dài trên 7,5 m nhưng không quá 24 m"}
+{"id": "bieu:89033200#1", "text": "- - Có chiều dài trên 7,5 m nhưng không quá 24 m"}
+{"id": "bieu:890333#1", "text": "- - Có chiều dài trên 24 m"}
+{"id": "bieu:89033300#1", "text": "- - Có chiều dài trên 24 m"}
+{"id": "bieu:89039#1", "text": "- Loại khác:"}
+{"id": "bieu:890393#1", "text": "- - Có chiều dài không quá 7,5 m"}
+{"id": "bieu:89039300#1", "text": "- - Có chiều dài không quá 7,5 m"}
+{"id": "bieu:890399#1", "text": "- - Loại khác"}
+{"id": "bieu:89039900#1", "text": "- - Loại khác"}
+{"id": "bieu:8904#1", "text": "Tàu kéo và tàu đẩy"}
+{"id": "bieu:890400#1", "text": "Tàu kéo và tàu đẩy"}
+{"id": "bieu:89040010#1", "text": "- Tổng dung tích (gross tonnage) không quá 26"}
+{"id": "bieu:8904003#1", "text": "- Tổng dung tích (gross tonnage) trên 26:"}
+{"id": "bieu:89040032#1", "text": "- - Công suất không quá 1.200 hp"}
+{"id": "bieu:89040033#1", "text": "- - Công suất trên 1.200 hp nhưng không quá 3.200 hp"}
+{"id": "bieu:89040034#1", "text": "- - Công suất trên 3.200 hp nhưng không quá 4.000 hp"}
+{"id": "bieu:89040035#1", "text": "- - Công suất trên 4.000 hp"}
+{"id": "bieu:8905#1", "text": "Tàu đèn hiệu, tàu cứu hỏa, tàu hút nạo vét (tàu cuốc), cần cẩu nổi và tàu thuyền khác mà tính năng di động trên mặt nước chỉ nhằm bổ sung cho chức năng chính của các tàu thuyền này; ụ nổi sửa chữa tàu; dàn khoan hoặc dàn sản xuất nổi hoặc nửa nổi nửa chìm"}
+{"id": "bieu:890510#1", "text": "- Tàu hút nạo vét (tàu cuốc)"}
+{"id": "bieu:89051000#1", "text": "- Tàu hút nạo vét (tàu cuốc)"}
+{"id": "bieu:890520#1", "text": "- Dàn khoan hoặc dàn sản xuất nổi hoặc nửa nổi nửa chìm"}
+{"id": "bieu:89052000#1", "text": "- Dàn khoan hoặc dàn sản xuất nổi hoặc nửa nổi nửa chìm"}
+{"id": "bieu:890590#1", "text": "- Loại khác:"}
+{"id": "bieu:89059010#1", "text": "- - Ụ nổi sửa chữa tàu"}
+{"id": "bieu:89059090#1", "text": "- - Loại khác"}
+{"id": "bieu:8906#1", "text": "Tàu thuyền khác, kể cả tàu chiến và xuồng cứu sinh trừ thuyền dùng mái chèo"}
+{"id": "bieu:890610#1", "text": "- Tàu chiến"}
+{"id": "bieu:89061000#1", "text": "- Tàu chiến"}
+{"id": "bieu:890690#1", "text": "- Loại khác:"}
+{"id": "bieu:89069010#1", "text": "- - Có lượng giãn nước không quá 30 tấn"}
+{"id": "bieu:89069020#1", "text": "- - Có lượng giãn nước trên 30 tấn nhưng không quá 300 tấn"}
+{"id": "bieu:89069090#1", "text": "- - Loại khác"}
+{"id": "bieu:8907#1", "text": "Kết cấu nổi khác (ví dụ, bè mảng, thùng chứa chất lỏng, ketxon giếng kín (coffer-dams), cầu lên bờ, các loại phao nổi và mốc hiệu)"}
+{"id": "bieu:890710#1", "text": "- Bè mảng có thể bơm hơi"}
+{"id": "bieu:89071000#1", "text": "- Bè mảng có thể bơm hơi"}
+{"id": "bieu:890790#1", "text": "- Loại khác:"}
+{"id": "bieu:89079010#1", "text": "- - Các loại phao nổi (buoys)"}
+{"id": "bieu:89079090#1", "text": "- - Loại khác"}
+{"id": "bieu:8908#1", "text": "Tàu thuyền và kết cấu nổi khác để phá dỡ"}
+{"id": "bieu:890800#1", "text": "Tàu thuyền và kết cấu nổi khác để phá dỡ"}
+{"id": "bieu:89080000#1", "text": "Tàu thuyền và kết cấu nổi khác để phá dỡ"}
